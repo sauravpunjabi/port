@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiln &amp; Kerf — Architecture and Spatial Design, Pune</title>
+  <meta name="description" content="Kiln &amp; Kerf is an architecture and spatial design studio in Pune, building in brick, lime, timber and light.">
+  <meta name="theme-color" content="#121210">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;family=DM+Mono:wght@300;400;500&amp;family=Newsreader:ital,opsz,wght@1,6..72,200..800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Drawing sprite: every project, process and portrait "image" is defined once here and placed with <use>. -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <pattern id="pt-dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="#9A9385"/></pattern>
+      <pattern id="pt-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3 0V6" stroke="#9A9385" stroke-width="1"/></pattern>
+      <pattern id="pt-hatch-t" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M2.5 0V5" stroke="#C4622D" stroke-width="1.2"/></pattern>
+      <pattern id="pt-water" width="10" height="5" patternUnits="userSpaceOnUse"><path d="M0 2.5H6" stroke="#4F7A6E" stroke-width="1"/></pattern>
+      <pattern id="pt-brick" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#C4622D"/><path d="M0 .75H24M0 6.75H24M.75 0V6M12.75 6V12" stroke="#1C1B18" stroke-width="1.5"/></pattern>
+      <pattern id="pt-jaali" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#C4622D"/><rect x="3" y="3" width="6" height="6" fill="#121210"/></pattern>
+
+      <!-- 01 Laterite House: plan -->
+      <symbol id="d-01" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/><rect width="400" height="300" fill="url(#pt-dot)"/>
+        <path d="M70 50H330V250H70ZM86 66V234H314V66Z" fill="url(#pt-hatch-t)" fill-rule="evenodd" stroke="#C4622D" stroke-width="1.5"/>
+        <rect x="166" y="116" width="68" height="68" fill="#C4622D"/>
+        <circle cx="200" cy="150" r="13" fill="#4F7A6E"/>
+        <path d="M86 150H124M276 150H314M200 66V116M200 184V234" fill="none" stroke="#E9E3D6" stroke-width="3"/>
+        <path d="M150 150A26 26 0 0 0 124 124M250 150A26 26 0 0 1 276 124" fill="none" stroke="#9A9385" stroke-dasharray="3 3"/>
+        <path d="M124 150V124M276 150V124" fill="none" stroke="#E9E3D6"/>
+        <path d="M70 274H330M70 268V280M330 268V280" fill="none" stroke="#9A9385"/>
+        <circle cx="358" cy="44" r="14" fill="none" stroke="#9A9385"/><path d="M358 32L364 50H352Z" fill="#E9E3D6"/>
+        <text x="70" y="34" fill="#9A9385">PLAN — 1:100</text><text x="200" y="294" fill="#9A9385" text-anchor="middle">18 400</text>
+      </symbol>
+
+      <!-- 02 Vetal Hill Library: section -->
+      <symbol id="d-02" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <rect y="250" width="400" height="50" fill="url(#pt-hatch)"/>
+        <path d="M60 130A50 50 0 0 1 160 130Z" fill="#4F7A6E"/>
+        <path d="M60 250V130A50 50 0 0 1 160 130A50 50 0 0 1 260 130A50 50 0 0 1 360 130V250M160 130V250M260 130V250" fill="none" stroke="#E9E3D6" stroke-width="1.5"/>
+        <path d="M60 250V225H120V200H180V175H240V150H300" fill="none" stroke="#C4622D" stroke-width="3"/>
+        <path d="M0 250H400" stroke="#E9E3D6" stroke-width="2"/>
+        <path d="M316 44L246 175M334 48L274 175M352 52L302 175" fill="none" stroke="#9A9385" stroke-dasharray="2 4"/>
+        <circle cx="340" cy="34" r="10" fill="none" stroke="#C4622D" stroke-width="1.5"/>
+        <path d="M150 175V200M210 150V175M95 200V225" fill="none" stroke="#E9E3D6" stroke-width="2"/>
+        <text x="24" y="34" fill="#9A9385">SECTION A–A</text>
+      </symbol>
+
+      <!-- 03 Kerf Bench: elevation and bent plank -->
+      <symbol id="d-03" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/><rect width="400" height="300" fill="url(#pt-dot)"/>
+        <path d="M80 96Q200 40 320 96" fill="none" stroke="#C4622D" stroke-width="14"/>
+        <path d="M80 96Q200 40 320 96" fill="none" stroke="#121210" stroke-width="9" stroke-dasharray="1.5 9"/>
+        <rect x="60" y="150" width="280" height="30" fill="#C4622D"/>
+        <path d="M74 165H326" stroke="#121210" stroke-width="20" stroke-dasharray="2 10"/>
+        <path d="M96 180L82 246M304 180L318 246" fill="none" stroke="#E9E3D6" stroke-width="7"/>
+        <path d="M30 248H370" fill="none" stroke="#9A9385"/>
+        <path d="M60 130H340M60 124V136M340 124V136" fill="none" stroke="#9A9385"/>
+        <circle cx="296" cy="165" r="30" fill="none" stroke="#E9E3D6" stroke-dasharray="2 3"/>
+        <path d="M318 145L346 116H384" fill="none" stroke="#E9E3D6"/>
+        <text x="200" y="124" fill="#9A9385" text-anchor="middle">1800</text><text x="350" y="110" fill="#9A9385">D3</text>
+        <text x="30" y="274" fill="#9A9385">ELEVATION — 1:10</text>
+      </symbol>
+
+      <!-- 04 Prabhat Road Flat: furnished plan -->
+      <symbol id="d-04" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <rect x="225" y="66" width="100" height="70" fill="url(#pt-hatch)"/>
+        <rect x="225" y="146" width="100" height="22" fill="#4F7A6E"/>
+        <path d="M320 186H340V246H252V228H320Z" fill="#C4622D"/>
+        <rect x="70" y="190" width="80" height="56" fill="none" stroke="#E9E3D6"/><rect x="74" y="194" width="18" height="48" fill="none" stroke="#9A9385"/>
+        <circle cx="120" cy="100" r="28" fill="none" stroke="#C4622D" stroke-width="2"/>
+        <path d="M112 62h16M112 138h16M82 92v16M158 92v16" fill="none" stroke="#E9E3D6" stroke-width="4"/>
+        <path d="M50 40H350V260H50Z" fill="none" stroke="#E9E3D6" stroke-width="6"/>
+        <path d="M200 40V136M50 170H130M170 170H200V260" fill="none" stroke="#E9E3D6" stroke-width="3"/>
+        <path d="M130 170A40 40 0 0 1 170 210M200 136A30 30 0 0 1 230 166" fill="none" stroke="#9A9385" stroke-dasharray="3 3"/>
+        <path d="M90 37V43M140 37V43M250 37V43M310 37V43" fill="none" stroke="#121210" stroke-width="8"/>
+        <text x="50" y="284" fill="#9A9385">FLAT 4B — 1:50</text>
+      </symbol>
+      <!-- 05 Wai Courtyard School: ground floor -->
+      <symbol id="d-05" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <path d="M40 40H360V260H40ZM110 100V200H290V100Z" fill="url(#pt-hatch)" fill-rule="evenodd" stroke="#E9E3D6" stroke-width="1.5"/>
+        <path d="M110 40V100M170 40V100M230 40V100M290 40V100M40 150H110M290 150H360" fill="none" stroke="#E9E3D6" stroke-width="1.5"/>
+        <circle cx="200" cy="150" r="46" fill="none" stroke="#4F7A6E" stroke-dasharray="4 4"/>
+        <circle cx="200" cy="150" r="30" fill="#4F7A6E"/>
+        <path d="M120 111H286M120 189H286" fill="none" stroke="#E9E3D6" stroke-width="6" stroke-dasharray="6 14"/>
+        <rect x="180" y="200" width="40" height="60" fill="#C4622D"/>
+        <path d="M40 260A60 60 0 0 1 100 200" fill="none" stroke="#C4622D" stroke-dasharray="3 3"/>
+        <text x="40" y="284" fill="#9A9385">GROUND FLOOR — 1:200</text>
+      </symbol>
+
+      <!-- 06 House of Five Walls: plan -->
+      <symbol id="d-06" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/><rect width="400" height="300" fill="url(#pt-dot)"/>
+        <rect x="56" y="40" width="282" height="220" fill="none" stroke="#9A9385" stroke-dasharray="4 4"/>
+        <rect x="70" y="50" width="14" height="200" fill="url(#pt-hatch-t)" stroke="#C4622D"/>
+        <rect x="130" y="84" width="14" height="166" fill="url(#pt-hatch-t)" stroke="#C4622D"/>
+        <rect x="190" y="50" width="14" height="200" fill="#C4622D"/>
+        <rect x="250" y="50" width="14" height="150" fill="url(#pt-hatch-t)" stroke="#C4622D"/>
+        <rect x="310" y="50" width="14" height="200" fill="url(#pt-hatch-t)" stroke="#C4622D"/>
+        <rect x="264" y="214" width="46" height="36" fill="url(#pt-water)" stroke="#4F7A6E"/>
+        <path d="M20 280Q200 258 380 284" fill="none" stroke="#4F7A6E" stroke-width="1.5"/>
+        <path d="M84 150H130M204 120H250" fill="none" stroke="#E9E3D6" stroke-dasharray="1 4"/>
+        <text x="56" y="28" fill="#9A9385">FIVE WALLS — PLAN</text>
+      </symbol>
+
+      <!-- 07 Lime Bath: section -->
+      <symbol id="d-07" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <rect y="230" width="400" height="70" fill="url(#pt-hatch)"/>
+        <path d="M80 230V150A120 120 0 0 1 320 150V230H304V150A104 104 0 0 0 96 150V230Z" fill="url(#pt-hatch)" stroke="#E9E3D6" stroke-width="1.5"/>
+        <rect x="186" y="24" width="28" height="30" fill="#1C1B18"/>
+        <path d="M188 46L150 230M212 46L250 230" fill="none" stroke="#C4622D" stroke-dasharray="3 3"/>
+        <rect x="120" y="230" width="160" height="34" fill="#1C1B18"/>
+        <rect x="120" y="236" width="160" height="28" fill="url(#pt-water)"/>
+        <path d="M120 236H280" fill="none" stroke="#4F7A6E" stroke-width="2"/>
+        <path d="M120 230V242H132V254H144V264H280V230" fill="none" stroke="#E9E3D6"/>
+        <path d="M0 230H120M280 230H400" fill="none" stroke="#E9E3D6" stroke-width="2"/>
+        <text x="24" y="34" fill="#9A9385">SECTION B–B — 1:100</text>
+      </symbol>
+
+      <!-- 08 Jaali Lamp: elevation -->
+      <symbol id="d-08" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <path d="M200 0V60" fill="none" stroke="#9A9385"/>
+        <rect x="180" y="58" width="40" height="10" fill="#E9E3D6"/>
+        <rect x="144" y="68" width="112" height="150" fill="url(#pt-jaali)" stroke="#C4622D" stroke-width="2"/>
+        <path d="M134 90L60 66M134 143H50M134 196L60 222M266 90L340 66M266 143H350M266 196L340 222" fill="none" stroke="#9A9385" stroke-dasharray="2 4"/>
+        <ellipse cx="200" cy="262" rx="112" ry="12" fill="none" stroke="#4F7A6E" stroke-width="1.5"/>
+        <path d="M270 68H300M270 218H300M290 68V218" fill="none" stroke="#9A9385"/>
+        <text x="306" y="147" fill="#9A9385">450</text>
+        <text x="24" y="292" fill="#9A9385">ELEVATION — 1:5</text>
+      </symbol>
+
+      <!-- Process 01: survey -->
+      <symbol id="p-1" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <path d="M-10 250C80 210 150 270 240 230S380 180 410 200M-10 210C80 170 160 230 240 190S380 140 410 160M-10 170C90 130 160 190 250 150S380 100 410 120M-10 130C90 90 170 150 250 110S380 70 410 80M-10 90C100 60 170 110 260 70S380 40 410 44" fill="none" stroke="#9A9385"/>
+        <path d="M110 110L300 86L330 200L130 228Z" fill="none" stroke="#C4622D" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <circle cx="180" cy="150" r="14" fill="none" stroke="#4F7A6E" stroke-width="1.5"/>
+        <circle cx="262" cy="132" r="9" fill="#4F7A6E"/>
+        <path d="M40 110A170 80 0 0 1 360 110" fill="none" stroke="#E9E3D6" stroke-dasharray="1 5"/>
+        <circle cx="300" cy="66" r="7" fill="#C4622D"/>
+        <path d="M200 260L230 230M230 230H216M230 230V244" fill="none" stroke="#E9E3D6"/>
+        <text x="24" y="292" fill="#9A9385">CONTOURS AT 0.5 M</text>
+      </symbol>
+
+      <!-- Process 02: section -->
+      <symbol id="p-2" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <rect y="240" width="400" height="60" fill="url(#pt-hatch)"/>
+        <path d="M56 96L200 46L348 112V124L200 60L56 108Z" fill="#C4622D"/>
+        <rect x="80" y="100" width="12" height="140" fill="#C4622D"/>
+        <rect x="308" y="114" width="12" height="126" fill="#C4622D"/>
+        <rect x="92" y="160" width="216" height="8" fill="#E9E3D6"/>
+        <path d="M120 240V228H132V216H144V204H156V192H168V180H180V168" fill="none" stroke="#E9E3D6" stroke-width="1.5"/>
+        <circle cx="250" cy="198" r="5" fill="#E9E3D6"/><path d="M250 204V232M242 214H258" fill="none" stroke="#E9E3D6" stroke-width="2"/>
+        <path d="M0 240H400" fill="none" stroke="#E9E3D6" stroke-width="2"/>
+        <path d="M366 46V240M360 46H372M360 240H372" fill="none" stroke="#9A9385"/>
+        <text x="352" y="38" fill="#9A9385">+7.20</text>
+        <text x="24" y="34" fill="#9A9385">SECTION — 1:50</text>
+      </symbol>
+
+      <!-- Process 03: material -->
+      <symbol id="p-3" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/>
+        <rect x="40" y="40" width="204" height="216" fill="url(#pt-brick)"/>
+        <rect x="270" y="40" width="90" height="60" fill="#4F7A6E"/>
+        <rect x="270" y="120" width="90" height="60" fill="url(#pt-hatch)" stroke="#9A9385"/>
+        <circle cx="315" cy="226" r="30" fill="#E9E3D6"/>
+        <circle cx="315" cy="226" r="18" fill="none" stroke="#9A9385"/>
+        <text x="270" y="114" fill="#9A9385">M-02 OXIDE</text><text x="270" y="194" fill="#9A9385">M-03 LIME</text>
+        <text x="40" y="276" fill="#9A9385">M-01 HAND-MOULDED, 230 × 110</text>
+      </symbol>
+
+      <!-- Process 04: site -->
+      <symbol id="p-4" viewBox="0 0 400 300">
+        <rect width="400" height="300" fill="#1C1B18"/><rect width="400" height="300" fill="url(#pt-dot)"/>
+        <path d="M120 140L220 90L300 130L200 180Z" fill="url(#pt-hatch)" stroke="#E9E3D6"/>
+        <path d="M120 140L200 180V260L120 220Z" fill="#C4622D"/>
+        <path d="M200 180L300 130V210L200 260Z" fill="#4F7A6E"/>
+        <path d="M100 70V236M320 60V226M100 120L210 66M100 176L176 214" fill="none" stroke="#E9E3D6" stroke-dasharray="2 3"/>
+        <path d="M356 272V30H190M356 30L384 58M356 64L330 30" fill="none" stroke="#E9E3D6" stroke-width="1.5"/>
+        <path d="M232 30V70" fill="none" stroke="#9A9385"/><rect x="224" y="70" width="16" height="10" fill="#C4622D"/>
+        <path d="M60 272H380" fill="none" stroke="#9A9385"/>
+        <text x="24" y="34" fill="#9A9385">SITE — WEEK 34</text>
+      </symbol>
+
+      <!-- Portrait backdrop: accent via currentColor -->
+      <symbol id="portrait" viewBox="0 0 300 375">
+        <rect width="300" height="375" fill="#1C1B18"/><rect width="300" height="375" fill="url(#pt-dot)"/>
+        <path d="M150 20V355M20 150H280" fill="none" stroke="#9A9385" stroke-width=".75" stroke-dasharray="2 4"/>
+        <circle cx="150" cy="150" r="80" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M36 375C36 292 88 252 150 252S264 292 264 375Z" fill="url(#pt-hatch)" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="cols" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="hdr">
+    <a class="hdr__mark" href="#top">Kiln <span>&amp;</span> Kerf</a>
+    <p class="hdr__index label" aria-hidden="true"><span data-sec-num>01</span> / <span data-sec-total>07</span><span class="hdr__sec" data-sec-name>Intro</span></p>
+    <nav class="hdr__nav" aria-label="Primary">
+      <ul>
+        <li><a href="#index">Index</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p class="hdr__clock label"><span class="hdr__city">Pune</span> <time data-clock>--:--:--</time> <abbr title="India Standard Time">IST</abbr></p>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
+      <span class="visually-hidden" data-burger-label>Open menu</span>
+      <span class="burger__bar" aria-hidden="true"></span><span class="burger__bar" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menu" data-menu>
+    <ol class="menu__list">
+      <li><a href="#index"><span class="label">01</span>Index</a></li>
+      <li><a href="#work"><span class="label">02</span>Work</a></li>
+      <li><a href="#process"><span class="label">03</span>Process</a></li>
+      <li><a href="#studio"><span class="label">04</span>Studio</a></li>
+      <li><a href="#contact"><span class="label">05</span>Contact</a></li>
+    </ol>
+    <p class="menu__foot label"><span>18.5204° N, 73.8567° E</span><a href="mailto:studio@kilnandkerf.example">studio@kilnandkerf.example</a></p>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="top" tabindex="-1" data-section="Intro" aria-labelledby="hero-title">
+      <div class="hero__meta label">
+        <p>Practice no. 0417</p>
+        <p>Architecture / Interiors / Objects</p>
+        <p>Vol. XIV — 2011–2025</p>
+      </div>
+      <h1 class="hero__title" id="hero-title" data-vf><span class="hero__line">Kiln</span> <span class="hero__line">&amp; Kerf</span></h1>
+      <div class="hero__foot">
+        <p class="hero__statement">An architecture and spatial design studio in Pune, building in brick, lime, timber and light.</p>
+        <p class="hero__coords label">18.5204° N, 73.8567° E</p>
+      </div>
+    </section>
+
+    <section class="sec" id="index" data-section="Index" aria-labelledby="index-title">
+      <header class="sec__head">
+        <p class="label sec__num">02 — Index</p>
+        <h2 class="h2" id="index-title"><span class="reveal">Index</span> <span class="reveal">of work</span></h2>
+        <p class="sec__aside caption">Eight projects, 2020 to 2025. Each drawn, detailed and built from the studio in Koregaon Park.</p>
+      </header>
+      <div class="idx__cols label" aria-hidden="true"><span>No.</span><span>Project</span><span>Type</span><span>Year</span><span>Location</span></div>
+      <ol class="idx" data-index>
+        <li class="idx__item" data-drawing="d-01">
+          <button class="idx__row" type="button" id="ib-1" aria-expanded="false" aria-controls="ip-1"><span class="idx__n">01</span><span class="idx__name">Laterite House</span><span class="idx__type">Residential</span><span class="idx__year">2025</span><span class="idx__loc">Mulshi</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-1" role="region" aria-labelledby="ib-1"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Plan of Laterite House: a courtyard ringed by thick stone walls"><use href="#d-01"/></svg><p class="caption">A courtyard house cut into a laterite slope above the Mulshi reservoir. Walls of the stone dug from its own footings.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-02">
+          <button class="idx__row" type="button" id="ib-2" aria-expanded="false" aria-controls="ip-2"><span class="idx__n">02</span><span class="idx__name">Vetal Hill Library</span><span class="idx__type">Public</span><span class="idx__year">2024</span><span class="idx__loc">Pune</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-2" role="region" aria-labelledby="ib-2"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Section of Vetal Hill Library: three brick vaults over stepped reading floors"><use href="#d-02"/></svg><p class="caption">Three brick vaults over reading floors that step down the hill, so every desk faces north light.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-03">
+          <button class="idx__row" type="button" id="ib-3" aria-expanded="false" aria-controls="ip-3"><span class="idx__n">03</span><span class="idx__name">Kerf Bench</span><span class="idx__type">Objects</span><span class="idx__year">2024</span><span class="idx__loc">Pune</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-3" role="region" aria-labelledby="ib-3"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Elevation of Kerf Bench: a teak plank bent by a row of saw cuts"><use href="#d-03"/></svg><p class="caption">One teak plank, bent by a row of saw cuts on its underside. The bench the studio is named after.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-04">
+          <button class="idx__row" type="button" id="ib-4" aria-expanded="false" aria-controls="ip-4"><span class="idx__n">04</span><span class="idx__name">Prabhat Road Flat</span><span class="idx__type">Interiors</span><span class="idx__year">2023</span><span class="idx__loc">Pune</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-4" role="region" aria-labelledby="ib-4"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Furnished plan of Prabhat Road Flat"><use href="#d-04"/></svg><p class="caption">A 1970s flat opened into two rooms: one for cooking and eating, one for everything else.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-05">
+          <button class="idx__row" type="button" id="ib-5" aria-expanded="false" aria-controls="ip-5"><span class="idx__n">05</span><span class="idx__name">Wai Courtyard School</span><span class="idx__type">Public</span><span class="idx__year">2022</span><span class="idx__loc">Wai</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-5" role="region" aria-labelledby="ib-5"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Ground floor of Wai Courtyard School: classrooms around a colonnaded court and a tree"><use href="#d-05"/></svg><p class="caption">Eight classrooms around a colonnade and a single neem tree. Lessons move outside from October to March.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-06">
+          <button class="idx__row" type="button" id="ib-6" aria-expanded="false" aria-controls="ip-6"><span class="idx__n">06</span><span class="idx__name">House of Five Walls</span><span class="idx__type">Residential</span><span class="idx__year">2022</span><span class="idx__loc">Alibag</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-6" role="region" aria-labelledby="ib-6"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Plan of House of Five Walls: five parallel brick walls under one roof"><use href="#d-06"/></svg><p class="caption">Five parallel brick walls carry one roof. The rooms are simply the gaps between them.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-07">
+          <button class="idx__row" type="button" id="ib-7" aria-expanded="false" aria-controls="ip-7"><span class="idx__n">07</span><span class="idx__name">Lime Bath</span><span class="idx__type">Interiors</span><span class="idx__year">2021</span><span class="idx__loc">Nashik</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-7" role="region" aria-labelledby="ib-7"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Section of Lime Bath: a domed room lit from an oculus above a sunken pool"><use href="#d-07"/></svg><p class="caption">A domed bathing room finished in polished lime, lit only from an oculus above the pool.</p></div></div>
+        </li>
+        <li class="idx__item" data-drawing="d-08">
+          <button class="idx__row" type="button" id="ib-8" aria-expanded="false" aria-controls="ip-8"><span class="idx__n">08</span><span class="idx__name">Jaali Lamp</span><span class="idx__type">Objects</span><span class="idx__year">2020</span><span class="idx__loc">Pune</span><span class="idx__plus" aria-hidden="true"></span></button>
+          <div class="idx__panel" id="ip-8" role="region" aria-labelledby="ib-8"><div class="idx__inner"><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Elevation of Jaali Lamp: a terracotta cylinder pierced with a square grid"><use href="#d-08"/></svg><p class="caption">A terracotta cylinder pierced in a square grid, thrown and cut by a potter in Kumbharwada.</p></div></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec" id="work" data-section="Work" aria-labelledby="work-title">
+      <header class="sec__head">
+        <p class="label sec__num">03 — Selected work</p>
+        <h2 class="h2" id="work-title"><span class="reveal">Built</span> <span class="reveal">&amp; drawn</span></h2>
+      </header>
+      <div class="filters">
+        <div class="filters__bar" role="group" aria-label="Filter projects by type" data-filters>
+          <button class="filter" type="button" aria-pressed="true" data-filter="all">All<sup>08</sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="residential">Residential<sup>02</sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="interiors">Interiors<sup>02</sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="public">Public<sup>02</sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="objects">Objects<sup>02</sup></button>
+          <span class="filters__line" aria-hidden="true"></span>
+        </div>
+        <p class="filters__count label" aria-live="polite">Showing <span data-count>08</span> of 08 projects</p>
+      </div>
+      <ul class="grid" data-grid>
+        <li class="card" data-cat="residential"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Plan of Laterite House"><use href="#d-01"/></svg><figcaption><span class="label">01</span><span class="card__name">Laterite House</span><span class="label">Residential, 2025</span></figcaption></figure></li>
+        <li class="card" data-cat="public"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Section of Vetal Hill Library"><use href="#d-02"/></svg><figcaption><span class="label">02</span><span class="card__name">Vetal Hill Library</span><span class="label">Public, 2024</span></figcaption></figure></li>
+        <li class="card" data-cat="objects"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Elevation of Kerf Bench"><use href="#d-03"/></svg><figcaption><span class="label">03</span><span class="card__name">Kerf Bench</span><span class="label">Objects, 2024</span></figcaption></figure></li>
+        <li class="card" data-cat="interiors"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Plan of Prabhat Road Flat"><use href="#d-04"/></svg><figcaption><span class="label">04</span><span class="card__name">Prabhat Road Flat</span><span class="label">Interiors, 2023</span></figcaption></figure></li>
+        <li class="card" data-cat="public"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Ground floor of Wai Courtyard School"><use href="#d-05"/></svg><figcaption><span class="label">05</span><span class="card__name">Wai Courtyard School</span><span class="label">Public, 2022</span></figcaption></figure></li>
+        <li class="card" data-cat="residential"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Plan of House of Five Walls"><use href="#d-06"/></svg><figcaption><span class="label">06</span><span class="card__name">House of Five Walls</span><span class="label">Residential, 2022</span></figcaption></figure></li>
+        <li class="card" data-cat="interiors"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Section of Lime Bath"><use href="#d-07"/></svg><figcaption><span class="label">07</span><span class="card__name">Lime Bath</span><span class="label">Interiors, 2021</span></figcaption></figure></li>
+        <li class="card" data-cat="objects"><figure><svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Elevation of Jaali Lamp"><use href="#d-08"/></svg><figcaption><span class="label">08</span><span class="card__name">Jaali Lamp</span><span class="label">Objects, 2020</span></figcaption></figure></li>
+      </ul>
+    </section>
+
+    <section class="process" id="process" data-section="Process" aria-labelledby="process-title" data-process>
+      <div class="process__sticky">
+        <header class="process__head">
+          <p class="label sec__num">04 — Process</p>
+          <h2 class="h2" id="process-title"><span class="reveal">Four drawings,</span> <span class="reveal">one building</span></h2>
+          <div class="process__bar" aria-hidden="true"><span data-process-bar></span></div>
+        </header>
+        <ol class="process__track" data-process-track>
+          <li class="stage">
+            <p class="label">Stage 01 / 04</p>
+            <svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Survey drawing: contour lines, site boundary, trees and the sun's path"><use href="#p-1"/></svg>
+            <h3 class="stage__title">Survey</h3>
+            <p class="caption">We walk the site at four times of day and draw what the ground already does: where water runs, where shade sits at three in the afternoon.</p>
+          </li>
+          <li class="stage">
+            <p class="label">Stage 02 / 04</p>
+            <svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Section drawing: sloped roof, brick walls, a floor slab and stair"><use href="#p-2"/></svg>
+            <h3 class="stage__title">Section</h3>
+            <p class="caption">Every project begins as one long section at 1:50, pinned to the studio wall and redrawn until the light and the stair agree.</p>
+          </li>
+          <li class="stage">
+            <p class="label">Stage 03 / 04</p>
+            <svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Material board: brick bond, oxide, lime and a stone core"><use href="#p-3"/></svg>
+            <h3 class="stage__title">Material</h3>
+            <p class="caption">Bricks are fired within sixty kilometres of the site. We test lime, oxide and stone in the yard behind the studio before anything is specified.</p>
+          </li>
+          <li class="stage">
+            <p class="label">Stage 04 / 04</p>
+            <svg class="drawing" viewBox="0 0 400 300" role="img" aria-label="Site drawing: a building in axonometric under a crane"><use href="#p-4"/></svg>
+            <h3 class="stage__title">Site</h3>
+            <p class="caption">One of us is on site every week until handover. Most of the drawings that matter are made there, in chalk, on the slab.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec" id="studio" data-section="Studio" aria-labelledby="studio-title">
+      <header class="sec__head">
+        <p class="label sec__num">05 — Studio</p>
+        <h2 class="h2" id="studio-title"><span class="reveal">Four people,</span> <span class="reveal">one table</span></h2>
+        <p class="sec__aside caption">Hover or focus a portrait to read what each of us spends the week on.</p>
+      </header>
+      <ul class="team">
+        <li class="member" style="--accent: var(--terra)">
+          <div class="member__card" tabindex="0">
+            <div class="member__face member__face--front" aria-hidden="true">
+              <svg viewBox="0 0 300 375"><use href="#portrait"/></svg>
+              <span class="member__mono" style="--w: 800; --s: 75">AK</span>
+              <span class="member__fig label">Fig. 05.1</span>
+            </div>
+            <div class="member__face member__face--back"><p class="caption">Draws every project first in section, at 1:20, in pencil, before anyone opens a laptop.</p></div>
+          </div>
+          <h3 class="member__name">Anaya Kulkarni</h3>
+          <p class="label">Founding architect</p>
+        </li>
+        <li class="member" style="--accent: var(--copper)">
+          <div class="member__card" tabindex="0">
+            <div class="member__face member__face--front" aria-hidden="true">
+              <svg viewBox="0 0 300 375"><use href="#portrait"/></svg>
+              <span class="member__mono" style="--w: 300; --s: 100">RD</span>
+              <span class="member__fig label">Fig. 05.2</span>
+            </div>
+            <div class="member__face member__face--back"><p class="caption">Runs the brick and lime trials in the yard, and keeps the kiln logbooks for every supplier we use.</p></div>
+          </div>
+          <h3 class="member__name">Rohan Deshpande</h3>
+          <p class="label">Partner, building technology</p>
+        </li>
+        <li class="member" style="--accent: var(--bone)">
+          <div class="member__card" tabindex="0">
+            <div class="member__face member__face--front" aria-hidden="true">
+              <svg viewBox="0 0 300 375"><use href="#portrait"/></svg>
+              <span class="member__mono" style="--w: 600; --s: 88">MS</span>
+              <span class="member__fig label">Fig. 05.3</span>
+            </div>
+            <div class="member__face member__face--back"><p class="caption">Plans rooms from how light enters them at seven in the morning, then chooses the finishes last.</p></div>
+          </div>
+          <h3 class="member__name">Meher Sethi</h3>
+          <p class="label">Lead, interiors</p>
+        </li>
+        <li class="member" style="--accent: var(--terra)">
+          <div class="member__card" tabindex="0">
+            <div class="member__face member__face--front" aria-hidden="true">
+              <svg viewBox="0 0 300 375"><use href="#portrait"/></svg>
+              <span class="member__mono" style="--w: 200; --s: 75">TJ</span>
+              <span class="member__fig label">Fig. 05.4</span>
+            </div>
+            <div class="member__face member__face--back"><p class="caption">Builds the furniture, the lamps and most of the jigs used to make them, in the workshop downstairs.</p></div>
+          </div>
+          <h3 class="member__name">Tanvi Joshi</h3>
+          <p class="label">Objects &amp; joinery</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec numbers" id="numbers" data-section="Numbers" aria-labelledby="numbers-title">
+      <header class="sec__head sec__head--row">
+        <p class="label sec__num">06 — Numbers</p>
+        <h2 class="numbers__title caption" id="numbers-title">Fourteen years, counted plainly.</h2>
+      </header>
+      <ul class="stats">
+        <li class="stat"><p class="stat__num"><span aria-hidden="true" data-count-to="14">14</span><span class="visually-hidden">14</span></p><p class="label">Years of practice in Pune</p></li>
+        <li class="stat"><p class="stat__num"><span aria-hidden="true" data-count-to="63">63</span><span class="visually-hidden">63</span></p><p class="label">Projects built and lived in</p></li>
+        <li class="stat"><p class="stat__num"><span aria-hidden="true" data-count-to="1240000">12,40,000</span><span class="visually-hidden">12,40,000 (1.24 million)</span></p><p class="label">Hand-moulded bricks specified</p></li>
+      </ul>
+    </section>
+
+    <section class="sec contact" id="contact" data-section="Contact" aria-labelledby="contact-title">
+      <div class="contact__intro">
+        <p class="label sec__num">07 — Contact</p>
+        <h2 class="h2" id="contact-title"><span class="reveal">Start a</span> <span class="reveal">drawing</span></h2>
+        <p class="caption">Tell us about the site, the people who will use it, and roughly what you can spend. We answer every letter within three working days.</p>
+        <dl class="contact__meta">
+          <div><dt class="label">Studio</dt><dd>Lane 7, Koregaon Park<br>Pune 411001</dd></div>
+          <div><dt class="label">Write</dt><dd><a href="mailto:studio@kilnandkerf.example">studio@kilnandkerf.example</a></dd></div>
+          <div><dt class="label">Hours</dt><dd>Mon–Sat, 10:00–18:30 IST</dd></div>
+        </dl>
+      </div>
+
+      <div class="contact__body">
+        <form class="form" novalidate data-form>
+          <div class="field">
+            <label class="label" for="f-name">Name</label>
+            <input class="input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field__err" id="f-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label class="label" for="f-email">Email</label>
+            <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+            <p class="field__err" id="f-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <span class="label" id="f-type-label">Project type</span>
+            <div class="select" data-select>
+              <div class="select__btn input" id="f-type" role="combobox" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-controls="f-type-list" aria-labelledby="f-type-label f-type-value" aria-describedby="f-type-err" aria-required="true">
+                <span id="f-type-value" data-select-value>Choose one</span><span class="select__chev" aria-hidden="true"></span>
+              </div>
+              <ul class="select__list" id="f-type-list" role="listbox" aria-labelledby="f-type-label" tabindex="-1">
+                <li class="select__opt" id="opt-1" role="option" aria-selected="false" data-value="residential">Residential<span class="label">House, apartment</span></li>
+                <li class="select__opt" id="opt-2" role="option" aria-selected="false" data-value="interiors">Interiors<span class="label">Room, flat, shop</span></li>
+                <li class="select__opt" id="opt-3" role="option" aria-selected="false" data-value="public">Public<span class="label">School, library, civic</span></li>
+                <li class="select__opt" id="opt-4" role="option" aria-selected="false" data-value="objects">Objects<span class="label">Furniture, lighting</span></li>
+                <li class="select__opt" id="opt-5" role="option" aria-selected="false" data-value="other">Something else<span class="label">Tell us below</span></li>
+              </ul>
+              <input type="hidden" name="type" data-select-input>
+            </div>
+            <p class="field__err" id="f-type-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <div class="field__row"><label class="label" for="f-budget">Approximate budget</label><output class="field__out" for="f-budget" data-budget-out>₹ 75 L</output></div>
+            <div class="range" data-range><input id="f-budget" name="budget" type="range" min="10" max="500" step="5" value="75" aria-valuetext="₹75 lakh"></div>
+            <div class="range__scale label" aria-hidden="true"><span>₹ 10 L</span><span>₹ 5 Cr +</span></div>
+          </div>
+          <div class="field field--wide">
+            <div class="field__row"><label class="label" for="f-msg">About the project</label><span class="field__out label" data-msg-count aria-hidden="true">0 / 20</span></div>
+            <textarea class="input" id="f-msg" name="message" rows="5" required aria-describedby="f-msg-hint f-msg-err"></textarea>
+            <p class="visually-hidden" id="f-msg-hint">At least 20 characters.</p>
+            <p class="field__err" id="f-msg-err" aria-live="polite"></p>
+          </div>
+          <div class="form__foot field--wide">
+            <p class="form__status label" id="form-status" aria-live="polite" data-form-status>4 fields to complete</p>
+            <button class="btn" type="submit" disabled aria-describedby="form-status" data-submit>Send enquiry <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+
+        <div class="success" data-success hidden>
+          <svg class="success__draw" viewBox="0 0 200 140" aria-hidden="true">
+            <path pathLength="1" d="M10 130H190"/>
+            <path pathLength="1" d="M30 130V80A70 70 0 0 1 170 80V130"/>
+            <path pathLength="1" d="M62 130V88A38 38 0 0 1 138 88V130"/>
+            <path pathLength="1" d="M100 10V50M48 30L70 58M152 30L130 58"/>
+          </svg>
+          <h3 class="success__title" tabindex="-1" data-success-title>Received.</h3>
+          <p class="caption">Thank you<span data-success-name></span>. Your letter is on the table; we will write back within three working days.</p>
+          <button class="btn btn--ghost" type="button" data-reset>Write another</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="ftr__top">
+      <ul class="ftr__social">
+        <li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.are.na/" rel="noopener">Are.na</a></li>
+        <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:studio@kilnandkerf.example">Email</a></li>
+      </ul>
+      <p class="label">© 2026 Kiln &amp; Kerf Architects LLP. Drawn in Pune.</p>
+      <button class="ftr__up" type="button" data-to-top>Back to top <span aria-hidden="true">↑</span></button>
+    </div>
+    <p class="ftr__mark" aria-hidden="true">Kiln &amp; Kerf</p>
+  </footer>
+
+  <div class="preview" aria-hidden="true" data-preview>
+    <svg viewBox="0 0 400 300"><use href="#d-01" data-preview-use/></svg>
+    <p class="preview__label label" data-preview-label></p>
+  </div>
+  <div class="cursor" aria-hidden="true" data-cursor><span class="cursor__label">View</span></div>
+</body>
+</html>
